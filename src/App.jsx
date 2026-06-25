@@ -194,7 +194,7 @@ function Hero() {
     <section id="home" className="min-h-screen flex items-center pt-20">
       <div className="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
         <div>
-          <p className="text-[#FFA500] text-lg font-medium">Hi, I'm</p>
+          <p className="text-[#FFA500] text-lg font-medium">Hello, I'm</p>
           <h1 className="text-5xl md:text-6xl font-extrabold gradient-text mt-2">Aneesa Tariq</h1>
           <p className="text-gray-300 text-lg mt-4 leading-relaxed">
             Computer Science Student | AI Enthusiast | Full-Stack Web Developer | Author of "Reality of World"
@@ -214,7 +214,7 @@ function Hero() {
             <a href="https://github.com/aneesatariq-1" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-[#FF6B00] transition">
               <i className="fab fa-github"></i>
             </a>
-            <a href="https://linkedin.com/in/aneesa-tariq" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-[#FF6B00] transition">
+            <a href="https://www.linkedin.com/in/aneesa-tariq-799155387" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-[#FF6B00] transition">
               <i className="fab fa-linkedin"></i>
             </a>
             <a href="mailto:aneesawork1@gmail.com" className="text-gray-400 hover:text-[#FF6B00] transition">
@@ -337,11 +337,11 @@ function Projects() {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
           {filtered.map((project) => (
             <div key={project.id} className="project-card rounded-xl overflow-hidden">
-              <div className="relative h-56 w-full overflow-hidden">
+              <div className="relative h-56 w-full overflow-hidden bg-[#0a0a0a]">
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-full object-cover object-center"
+                  className="w-full h-full object-contain bg-[#0a0a0a]"
                   onError={(e) => e.target.src = `https://via.placeholder.com/400x250/1a1a1a/FF6B00?text=${project.title}`}
                 />
                 <div className="project-overlay absolute inset-0 flex items-center justify-center gap-3">
@@ -608,7 +608,7 @@ function Contact() {
                 Feel free to reach out through any of the platforms below.
               </p>
               <div className="flex flex-col gap-3 mt-6">
-                <a href="https://linkedin.com/in/aneesa-tariq" target="_blank" rel="noopener noreferrer" className="social-link bg-[#141414] p-4 rounded-xl flex items-center gap-3 text-gray-300 border border-orange-500/10">
+                <a href="https://www.linkedin.com/in/aneesa-tariq-799155387" target="_blank" rel="noopener noreferrer" className="social-link bg-[#141414] p-4 rounded-xl flex items-center gap-3 text-gray-300 border border-orange-500/10">
                   <i className="fab fa-linkedin text-2xl text-[#0A66C2]"></i> LinkedIn
                 </a>
                 <a href="https://github.com/aneesatariq-1" target="_blank" rel="noopener noreferrer" className="social-link bg-[#141414] p-4 rounded-xl flex items-center gap-3 text-gray-300 border border-orange-500/10">
@@ -617,8 +617,8 @@ function Contact() {
                 <a href="mailto:aneesawork1@gmail.com" className="social-link bg-[#141414] p-4 rounded-xl flex items-center gap-3 text-gray-300 border border-orange-500/10">
                   <i className="fas fa-envelope text-2xl text-[#EA4335]"></i> Email
                 </a>
-                <a href="https://wa.me/your-number" target="_blank" rel="noopener noreferrer" className="social-link bg-[#141414] p-4 rounded-xl flex items-center gap-3 text-gray-300 border border-orange-500/10">
-                  <i className="fab fa-whatsapp text-2xl text-[#25D366]"></i> WhatsApp
+                <a href="https://www.instagram.com/aneesacreates_" target="_blank" rel="noopener noreferrer" className="social-link bg-[#141414] p-4 rounded-xl flex items-center gap-3 text-gray-300 border border-orange-500/10">
+                  <i className="fab fa-instagram text-2xl text-[#E4405F]"></i> Instagram
                 </a>
               </div>
 
@@ -723,11 +723,14 @@ function Footer() {
             <a href="https://github.com/aneesatariq-1" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#FF6B00] transition">
               <i className="fab fa-github"></i>
             </a>
-            <a href="https://linkedin.com/in/aneesa-tariq" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#FF6B00] transition">
+            <a href="https://www.linkedin.com/in/aneesa-tariq-799155387" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#FF6B00] transition">
               <i className="fab fa-linkedin"></i>
             </a>
             <a href="mailto:aneesawork1@gmail.com" className="text-gray-500 hover:text-[#FF6B00] transition">
               <i className="fas fa-envelope"></i>
+            </a>
+            <a href="https://www.instagram.com/aneesacreates_" target="_blank" rel="noopener noreferrer" className="text-gray-500 hover:text-[#FF6B00] transition">
+              <i className="fab fa-instagram"></i>
             </a>
           </div>
         </div>
